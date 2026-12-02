@@ -7,7 +7,6 @@ A full-stack real-time chat application with secure authentication, live online/
 **Demo account (no sign-up needed):**
 - Email: sharma.kaustubh.05@gmail.com
 - Password: 12345
-- 
 ---
 
 ## Features
