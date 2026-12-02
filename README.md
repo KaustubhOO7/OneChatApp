@@ -8,6 +8,8 @@ A full-stack real-time chat application with secure authentication, live online/
 - Email: sharma.kaustubh.05@gmail.com
 - Password: 12345
 ---
+Running locally: The app depends on MongoDB, Redis, an SMTP email account (for OTP) and a Cloudflare R2 bucket, so the easiest way to try it is the live demo above.
+---
 
 ## Features
 
