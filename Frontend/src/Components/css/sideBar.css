@@ -1,0 +1,513 @@
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+
+    position: relative;
+
+    width: 340px;
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: rgba(255, 255, 255, .08);
+
+    border-right: 1px solid rgba(255, 255, 255, .15);
+
+}
+
+
+
+/* =========================
+   PROFILE SECTION
+========================= */
+
+
+.profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 25px;
+
+}
+
+
+/* =========================
+   PROFILE AVATAR
+========================= */
+
+.profile-avatar {
+    width: 50px;
+    height: 50px;
+
+    min-width: 50px;
+    min-height: 50px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: white;
+    color: #764ba2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 50%;
+}
+
+.profile-avatar:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+.profile-avatar:active {
+    transform: scale(.95);
+}
+
+
+
+
+
+
+
+
+/* =========================
+   PROFILE DETAILS
+========================= */
+
+
+.profile-details {
+
+
+    color: white;
+
+
+}
+
+
+.profile-details h3 {
+
+
+    margin: 0 0 5px;
+
+
+}
+
+
+
+.status {
+
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+
+}
+
+
+
+.online-dot {
+
+
+    width: 8px;
+
+    height: 8px;
+
+
+    border-radius: 50%;
+
+
+    background: #4ade80;
+
+
+}
+
+
+
+.online-text {
+
+
+    opacity: .7;
+
+    font-size: 13px;
+
+
+}
+
+
+
+/* =========================
+   ADD CONTACT BUTTON
+========================= */
+
+
+.add-contact {
+
+
+    margin-left: auto;
+
+}
+
+
+
+/* =========================
+   SEARCH
+========================= */
+
+
+.search-box {
+
+
+    padding: 20px;
+
+
+}
+
+
+
+.search-box input {
+
+
+    width: 100%;
+
+
+    padding: 14px;
+
+
+    border: none;
+
+
+    outline: none;
+
+
+    border-radius: 12px;
+
+
+    background: rgba(255, 255, 255, .15);
+
+
+    color: white;
+
+
+}
+
+
+
+.search-box input::placeholder {
+
+
+    color: rgba(255, 255, 255, .6);
+
+
+}
+
+
+
+/* =========================
+   CHAT LIST
+========================= */
+
+
+.chat-list {
+
+
+    flex: 1;
+
+
+    overflow: auto;
+
+
+}
+
+
+
+.chat-item {
+
+
+    display: flex;
+
+
+    align-items: center;
+
+
+    gap: 15px;
+
+
+    padding: 18px;
+
+
+    cursor: pointer;
+
+
+    transition: .3s;
+
+
+}
+
+
+
+.chat-item:hover,
+.chat-item.active {
+
+
+    background: rgba(255, 255, 255, .12);
+
+
+}
+
+/* =========================
+   CHAT USER AVATAR
+========================= */
+
+
+.avatar {
+
+
+    width: 55px;
+
+
+    height: 55px;
+
+
+    border-radius: 50%;
+
+
+    background: white;
+
+
+    color: #764ba2;
+
+
+    display: flex;
+
+
+    justify-content: center;
+
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+
+    font-size: 20px;
+
+
+    font-weight: bold;
+
+
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 50%;
+}
+
+
+
+/* =========================
+   CHAT INFORMATION
+========================= */
+
+
+.chat-info {
+
+
+    color: white;
+
+
+    overflow: hidden;
+
+    flex: 1;
+
+    min-width: 0;
+
+
+}
+
+
+
+.chat-info h4 {
+
+
+    margin: 0 0 5px;
+
+
+}
+
+
+
+.chat-info p {
+
+
+    margin: 0;
+
+
+    opacity: .7;
+
+
+    font-size: 14px;
+
+
+    white-space: nowrap;
+
+
+    overflow: hidden;
+
+
+    text-overflow: ellipsis;
+
+
+}
+
+
+
+/* =========================
+   CHAT LIST SCROLLBAR
+========================= */
+
+
+.chat-list::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+
+
+.chat-list::-webkit-scrollbar-track {
+
+
+    background: rgba(255, 255, 255, .05);
+
+
+    border-radius: 20px;
+
+
+    margin: 10px 0;
+
+
+}
+
+
+
+.chat-list::-webkit-scrollbar-thumb {
+
+
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, .45),
+            rgba(255, 255, 255, .2));
+
+
+    border-radius: 20px;
+
+
+    border: 2px solid transparent;
+
+
+    background-clip: padding-box;
+
+
+}
+
+
+.chat-list::-webkit-scrollbar-thumb:hover {
+
+
+    background: linear-gradient(180deg,
+            #ffffff,
+            #b8b8ff);
+
+
+}
+
+
+.chat-list::-webkit-scrollbar-corner {
+
+    background: transparent;
+
+}
+
+@media (max-width: 640px) {
+    .chat-container {
+        position: relative;
+    }
+
+    .sidebar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 10;
+
+        width: 100%;
+        height: 100%;
+
+        transition: transform .3s ease;
+    }
+
+    .chat-window {
+        width: 100%;
+    }
+
+    .chat-container.chat-open .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .profile {
+        padding: 18px;
+    }
+
+    .search-box {
+        padding: 15px;
+    }
+
+    .chat-item {
+        padding: 14px;
+    }
+
+    .avatar {
+        width: 48px;
+        height: 48px;
+        font-size: 17px;
+    }
+
+    .chat-info p {
+        font-size: 13px;
+    }
+
+
+}

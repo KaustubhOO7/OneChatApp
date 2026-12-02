@@ -1,0 +1,53 @@
+.session-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+
+    background-color: #ff4d4d;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: all 0.15s ease;
+}
+
+.session-btn:hover {
+    background-color: #ff3333;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 77, 77, 0.35);
+}
+
+.session-btn:active {
+    transform: translateY(2px) scale(0.96);
+    box-shadow: 0 2px 6px rgba(255, 77, 77, 0.2);
+}
+
+.session-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.session-btn-spinner {
+    width: 18px;
+    height: 18px;
+
+    display: inline-block;
+
+    border: 3px solid rgba(255, 255, 255, 0.25);
+    border-top: 3px solid #ffffff;
+
+    border-radius: 50%;
+
+    animation: button-spin 0.7s linear infinite;
+}
+
+@keyframes button-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

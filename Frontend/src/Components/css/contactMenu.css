@@ -1,0 +1,107 @@
+.menu-container {
+    position: absolute;
+
+    top: 25px;
+    right: 15px;
+
+    z-index: 1000;
+}
+
+
+/* + Button */
+.fab {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(15px);
+
+    color: white;
+
+    font-size: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    transition: .3s ease;
+}
+
+
+.fab:hover {
+    transform: translateY(-5px) scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+.fab:active {
+    transform: scale(0.95);
+}
+
+
+/* Popup */
+.menu {
+    position: absolute;
+
+    top: 50px;
+    right: 0;
+
+    width: 160px;
+
+    padding: 10px;
+
+    border-radius: 15px;
+
+    background: rgba(30, 30, 30, 0.45);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .25);
+}
+
+
+/* @keyframes popup {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+} */
+
+
+.menu-item {
+    width: 100%;
+    padding: 12px 15px;
+
+    margin-bottom: 6px;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    color: white;
+    cursor: pointer;
+}
+
+.menu-item:last-child {
+    margin-bottom: 0;
+}
+
+.menu-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+}

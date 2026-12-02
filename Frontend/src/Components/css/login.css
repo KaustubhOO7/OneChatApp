@@ -1,0 +1,213 @@
+.login-page,
+.login-page * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2,
+            #6a11cb,
+            #2575fc);
+    background-size: 300% 300%;
+    /* animation: gradientMove 10s ease infinite; */
+}
+
+/* @keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+} */
+
+.login-page .container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-page .login-form {
+    width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: white;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-page .login-form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.login-page .login-form p {
+    text-align: center;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+.login-page .input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.login-page .input-group input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 16px;
+}
+
+.login-page .input-group label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    color: rgba(255, 255, 255, 0.7);
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.login-page .input-group input:focus+label,
+.login-page .input-group input:not(:placeholder-shown)+label {
+    top: -10px;
+    left: 10px;
+    font-size: 12px;
+    background: #764ba2;
+    padding: 2px 8px;
+    border-radius: 8px;
+}
+
+.login-page .password-group {
+    position: relative;
+}
+
+.login-page #togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.login-page button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    color: #764ba2;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-page button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+.login-page .links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-page .links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-page .links a:hover {
+    text-decoration: underline;
+}
+
+.login-page ::placeholder {
+    color: transparent;
+}
+
+@media (max-width: 480px) {
+    .login-page .login-form {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .login-page .links {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.5);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: none;
+
+    transform: none;
+    pointer-events: none;
+}
+
+.button-spinner {
+    width: 18px;
+    height: 18px;
+
+    display: inline-block;
+
+    border: 3px solid rgba(255, 255, 255, 0.15);
+    border-top: 3px solid #0d2a2d;
+
+    border-radius: 50%;
+
+    animation: button-spin 0.7s linear infinite;
+}
+
+@keyframes button-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,220 @@
+.add-contact-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    z-index: 2000;
+}
+
+.add-contact-box {
+    position: relative;
+
+    width: 380px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(28, 28, 28, 0.92);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.45);
+
+    color: white;
+}
+
+/* Title */
+
+.add-contact-box h3 {
+    text-align: center;
+    margin-bottom: 30px;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+}
+
+/* Close Button */
+
+.close-btn {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    width: 36px;
+    height: 36px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: white;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: rotate(90deg);
+}
+
+/* Input Group */
+
+.input-group {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.input-group input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #8b5cf6;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.input-group label {
+    position: absolute;
+
+    left: 16px;
+    top: 14px;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    pointer-events: none;
+
+    transition: all 0.25s ease;
+}
+
+.input-group input:focus+label,
+.input-group input:not(:placeholder-shown)+label {
+    top: -10px;
+    left: 12px;
+
+    padding: 2px 8px;
+
+    border-radius: 8px;
+
+    background: #7c3aed;
+
+    color: white;
+
+    font-size: 12px;
+}
+
+/* Buttons */
+
+.contact-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.contact-buttons button {
+    flex: 1;
+
+    padding: 13px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Add Button */
+
+.add-btn {
+    background: #7c3aed;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #8b5cf6;
+    transform: translateY(-2px);
+}
+
+.add-btn:active {
+    transform: scale(0.98);
+}
+
+/* Clear Button */
+
+.clear-btn {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+}
+
+.clear-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-2px);
+}
+
+.clear-btn:active {
+    transform: scale(0.98);
+}
+
+.button-spinner-addContact {
+    width: 18px;
+    height: 18px;
+
+    display: inline-block;
+
+    border: 3px solid rgba(255, 255, 255, 0.25);
+    border-top: 3px solid #ffffff;
+
+    border-radius: 50%;
+
+    animation: button-spin 0.7s linear infinite;
+}
+
+@keyframes button-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

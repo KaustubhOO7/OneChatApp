@@ -1,0 +1,91 @@
+.close-tab-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2,
+            #6a11cb,
+            #2575fc);
+
+    font-family: "Poppins", sans-serif;
+}
+
+.close-tab-card {
+    width: 430px;
+
+    padding: 45px 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 22px;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+
+    color: white;
+}
+
+.warning-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.close-tab-card h1 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.close-tab-card p {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.sub-text {
+    margin-top: 14px;
+    margin-bottom: 32px;
+
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.close-tab-card button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    color: white;
+
+    background: linear-gradient(135deg,
+            #ff4d4d,
+            #ff2d55);
+
+    transition: all 0.25s ease;
+}
+
+.close-tab-card button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 12px 25px rgba(255, 77, 77, 0.35);
+}
+
+.close-tab-card button:active {
+    transform: scale(0.98);
+}
